@@ -1,0 +1,304 @@
+.padre {
+    background: linear-gradient(180deg, #fff5f5 0%, #f0fdf4 100%);
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.hijo1 {
+    text-align: center;
+    background: linear-gradient(90deg, #991b1b 0%, #dc2626 50%, #991b1b 100%);
+    color: #ffffff;
+    padding: 22px;
+    border: 4px solid #facc15;
+    border-radius: 16px;
+    box-shadow: 0 0 20px rgba(220, 38, 38, 0.45);
+    letter-spacing: 1.5px;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.45);
+}
+.hijo2 {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+}
+.hijo2 > ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 14px;
+    margin: 0;
+    background: linear-gradient(90deg, #064e3b 0%, #047857 50%, #064e3b 100%);
+    border: 4px solid #facc15;
+    border-radius: 16px;
+    box-shadow: 0 0 18px rgba(4, 120, 87, 0.45);
+}
+.hijo2 > ul > li {
+    margin: 5px 8px;
+}
+.hijo2 > ul > li > a {
+    background: linear-gradient(180deg, #fef08a 0%, #facc15 100%);
+    color: #7f1d1d;
+    padding: 9px 22px;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 800;
+    border: 2px solid #ffffff;
+    display: inline-block;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+}
+.hijo2 > ul > li > a:hover {
+    background: linear-gradient(180deg, #ef4444 0%, #b91c1c 100%);
+    color: #ffffff;
+    border-color: #facc15;
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 0 16px rgba(239, 68, 68, 0.75);
+}
+.padrepag1, .padrepag2, .padrepag3, .padrepag4, .padrepag5 {
+    display: flex;
+    gap: 16px;
+    min-height: 500px;
+}
+.uno, .dos, .tres, .cuatro {
+    width: 70%;
+    background-color: #ffffff;
+    color: #1f2937;
+    padding: 24px;
+    border: 4px solid #047857;
+    border-radius: 16px;
+    box-shadow: 0 6px 16px rgba(4, 120, 87, 0.15);
+    transition: all 0.4s ease;
+}
+.one, .two, .tree, .four, .five {
+    width: 30%;
+    padding: 22px;
+    border: 4px solid #facc15;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 12px;
+    color: #ffffff;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+.one, .tree, .five {
+    background: linear-gradient(180deg, #065f46 0%, #047857 100%);
+    box-shadow: 0 0 18px rgba(6, 95, 70, 0.4);
+}
+
+.two, .four {
+    background: linear-gradient(180deg, #dc2626 0%, #991b1b 100%);
+    box-shadow: 0 0 18px rgba(220, 38, 38, 0.4);
+}
+.cinco {
+    width: 70%;
+    background: linear-gradient(180deg, #064e3b 0%, #065f46 100%);
+    color: #ffffff;
+    padding: 24px;
+    border: 4px solid #facc15;
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(6, 78, 59, 0.45);
+}
+.hijo3 {
+    text-align: center;
+    background: linear-gradient(90deg, #991b1b 0%, #dc2626 50%, #991b1b 100%);
+    color: #fef08a;
+    padding: 16px;
+    border: 4px solid #facc15;
+    border-radius: 16px;
+    box-shadow: 0 0 18px rgba(220, 38, 38, 0.4);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.45);
+}
+.arbol-contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 12px auto;
+}
+.estrella-punta {
+    width: 30px;
+    height: 30px;
+    background-color: #cbd5e1;
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    margin-bottom: -4px;
+    z-index: 2;
+    transition: all 0.3s;
+}
+.estrella-encendida {
+    background-color: #facc15;
+    box-shadow: 0 0 25px #facc15, 0 0 40px #fef08a;
+    transform: scale(1.3) rotate(15deg);
+    animation: girarEstrella 2s infinite alternate ease-in-out;
+}
+@keyframes girarEstrella {
+    0% { transform: scale(1.2) rotate(-10deg); }
+    100% { transform: scale(1.35) rotate(10deg); }
+}
+
+.copa-arbol {
+    width: 0;
+    height: 0;
+    border-left: 45px solid transparent;
+    border-right: 45px solid transparent;
+    border-bottom: 55px solid #064e3b;
+    position: relative;
+    margin-top: -15px;
+}
+.copa-media {
+    border-left-width: 65px;
+    border-right-width: 65px;
+    border-bottom-width: 70px;
+    border-bottom-color: #065f46;
+}
+.copa-base {
+    border-left-width: 85px;
+    border-right-width: 85px;
+    border-bottom-width: 85px;
+    border-bottom-color: #047857;
+}
+.tronco-arbol {
+    width: 28px;
+    height: 30px;
+    background-color: #78350f;
+    border-radius: 0 0 4px 4px;
+}
+.luz-navidad {
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background-color: #cbd5e1;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+.luz-roja {
+    background-color: #ef4444;
+    box-shadow: 0 0 12px #ef4444, 0 0 22px #dc2626;
+    animation: parpadeo 0.85s infinite alternate;
+}
+.luz-dorada {
+    background-color: #facc15;
+    box-shadow: 0 0 12px #facc15, 0 0 22px #fef08a;
+    animation: parpadeo 1.05s infinite alternate-reverse;
+}
+.luz-azul {
+    background-color: #38bdf8;
+    box-shadow: 0 0 12px #38bdf8, 0 0 22px #7dd3fc;
+    animation: parpadeo 0.75s infinite alternate;
+}
+
+@keyframes parpadeo {
+    0% { opacity: 0.6; transform: scale(0.95); }
+    100% { opacity: 1; transform: scale(1.35); }
+}
+.copo-nieve {
+    position: absolute;
+    top: -15px;
+    width: 11px;
+    height: 11px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #facc15, 0 0 16px #ffffff;
+    animation: caer linear infinite;
+}
+@keyframes caer {
+    0% { transform: translateY(0) scale(0.8); opacity: 1; }
+    50% { transform: translateY(260px) scale(1.2); opacity: 0.9; }
+    100% { transform: translateY(530px) scale(0.7); opacity: 0.2; }
+}
+/* Buzón de los Deseos (Pag5): Fondo blanco con marco verde, combinando verde y rojo en letras */
+.buzon-noche-tema .cinco {
+    background: #ffffff;
+    color: #14532d;
+    border: 3px solid #16a34a;
+    box-shadow: 0 10px 24px rgba(22, 163, 74, 0.16);
+}
+
+.buzon-titulo {
+    color: #b91c1c !important;
+}
+
+.buzon-subtexto {
+    color: #14532d;
+}
+
+.buzon-panel-contador {
+    background-color: #f0fdf4;
+    border: 1.5px solid #86efac;
+    color: #b91c1c;
+}
+
+.buzon-badge-oro {
+    background-color: #dc2626 !important;
+    color: #ffffff !important;
+    font-weight: 700;
+}
+
+.buzon-label {
+    color: #b91c1c;
+}
+
+.buzon-input {
+    background-color: #ffffff !important;
+    color: #14532d !important;
+    border: 1.5px solid #22c55e !important;
+}
+
+.buzon-input:focus {
+    box-shadow: 0 0 0 0.2rem rgba(220, 38, 38, 0.2) !important;
+    border-color: #dc2626 !important;
+}
+
+.buzon-btn-enviar {
+    background-color: #16a34a !important;
+    color: #ffffff !important;
+    border: none !important;
+}
+
+.buzon-btn-enviar:hover {
+    background-color: #dc2626 !important;
+}
+
+.buzon-alerta {
+    background-color: #fef2f2 !important;
+    color: #14532d !important;
+    border: 1.5px solid #ef4444 !important;
+    font-weight: 600;
+}
+
+.buzon-extra-box {
+    border-color: #86efac !important;
+}
+
+.buzon-extra-titulo {
+    color: #b91c1c;
+}
+
+.buzon-mini-tarjeta {
+    background-color: #f0fdf4;
+    border: 1.5px solid #86efac;
+    color: #14532d;
+}
+/* Frases más grandes en la sección lateral de redes sociales en todas las páginas */
+.one h3,
+.two h3,
+.tree h3,
+.four h3,
+.five h3 {
+    font-size: 1.75rem !important;
+    font-weight: 700;
+}
+
+.one p,
+.two p,
+.tree p,
+.four p,
+.five p {
+    font-size: 1.15rem !important;
+    line-height: 1.45;
+}
